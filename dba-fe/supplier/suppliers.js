@@ -113,3 +113,11 @@ function backToDetails() {
   const id = new URLSearchParams(window.location.search).get("id");
   window.location.href = "supplier-details.html?id=" + id;
 }
+
+function openSuppliers(){
+  window.open("../supplier/suppliers.html", "_self");
+}
+
+function openBrand(){
+  window.open("../brand/brands.html", "_self");
+}
