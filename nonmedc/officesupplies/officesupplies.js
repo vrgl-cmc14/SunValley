@@ -105,11 +105,11 @@ function backToDetails() {
 }
 
 function openSuppliers() {
-  window.open("../supplier/suppliers.html", "_self");
+  window.open("../../supplier/suppliers.html", "_self");
 }
 
 function openBrand() {
-  window.open("../brand/brands.html", "_self");
+  window.open("../../brand/brands.html", "_self");
 }
 
 function openMedicalConsumables(){
@@ -163,4 +163,29 @@ function confirmOut(index) {
 
 function openNonMedicalConsumables(){
   window.open("../nonmedical-consumables.html", "_self");
+}
+
+function openNonMedicalConsumables(){
+  window.open("../../nonmedc/nonmedical-consumables.html", "_self")
+}
+
+function openDashboard(){
+  window.open("../../dashboard/dashboard.html", "_self")
+}
+
+
+function openUserManagement(){
+  window.open("../../user/user.html", "_self")
+}
+
+function backToMedicine(){
+  window.open("medicalsupplies.html", "_self")
+}
+
+function openSearch(){
+  window.open("officesupplies-search.html", "_self")
+}
+
+function backToEquipment(){
+  window.open("officesupplies.html", "_self")
 }
