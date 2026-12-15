@@ -369,11 +369,11 @@ function backToDetails() {
 }
 
 function openSuppliers() {
-  window.open("../supplier/suppliers.html", "_self");
+  window.open("../../supplier/suppliers.html", "_self");
 }
 
 function openBrand() {
-  window.open("../brand/brands.html", "_self");
+  window.open("../../brand/brands.html", "_self");
 }
 
 function openMedicalConsumables() {
@@ -396,5 +396,26 @@ function init() {
 window.onload = init;
 
 function openNonMedicalConsumables(){
-  window.open("../nonmedical-consumables.html", "_self");
+  window.open("../../nonmedc/nonmedical-consumables.html", "_self")
+}
+
+function openDashboard(){
+  window.open("../../dashboard/dashboard.html", "_self")
+}
+
+
+function openUserManagement(){
+  window.open("../../user/user.html", "_self")
+}
+
+function backToMedicine(){
+  window.open("medicalsupplies.html", "_self")
+}
+
+function openSearch(){
+  window.open("equipment-search.html", "_self")
+}
+
+function backToEquipment(){
+  window.open("equipment.html", "_self")
 }
