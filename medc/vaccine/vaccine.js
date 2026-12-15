@@ -175,3 +175,24 @@ function confirmOut(index) {
   closeOut();
   renderVaccine();
 }
+
+function openNonMedicalConsumables(){
+  window.open("../../nonmedc/nonmedical-consumables.html", "_self")
+}
+
+function openDashboard(){
+  window.open("../../dashboard/dashboard.html", "_self")
+}
+
+
+function openUserManagement(){
+  window.open("../../user/user.html", "_self")
+}
+
+function backToMedicine(){
+  window.open("vaccine.html", "_self")
+}
+
+function openSearch(){
+  window.open("vaccine-search.html", "_self")
+}
