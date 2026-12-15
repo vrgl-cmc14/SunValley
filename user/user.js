@@ -195,3 +195,19 @@ function savePassword() {
 function openUserManagement(){
     window.open("user.html", "_self")
 }
+
+function openSearch(){
+    window.open("user-search.html", "_self")
+}
+
+function openMedicalConsumables(){
+    window.open("../medc/medical-consumables.html", "_self")
+}
+
+function openNonMedicalConsumables(){
+    window.open("../nonmedc/nonmedical-consumables.html", "_self")
+}
+
+function openDashboard(){
+    window.open("../dashboard/dashboard.html", "_self")
+}
