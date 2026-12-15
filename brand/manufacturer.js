@@ -91,3 +91,8 @@ function brands(){
 function openSuppliers(){
   window.open("../supplier/suppliers.html", "_self");
 }
+
+function openSearch(){
+  window.open("search-brand-manufacturer.html", "_self")
+}
+

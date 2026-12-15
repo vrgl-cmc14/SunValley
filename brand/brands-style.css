@@ -290,3 +290,39 @@ h6{
 option{
     color: #005828;
 }
+
+.search-con{
+   display: flex; 
+}
+
+.search-child1{
+    flex: 1.5;
+}
+
+.search-child2{
+    flex: 7;
+
+}
+
+.search-child1 p{
+    color:#005828
+}
+
+.search-child2 input{
+    width: 98%;
+}
+.search-child1 button{
+    width: 95%;
+    margin-top: 0%;
+    font-size: 12px;
+    padding-top: 3%;
+    padding-bottom: 3.5%;
+}
+.search-child1 select{
+    width: 95%;
+    margin-top: 0%;
+}
+
+.search-child1 p, .search-child2 p{
+    font-size: 12px;
+}

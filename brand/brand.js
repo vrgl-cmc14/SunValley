@@ -101,3 +101,23 @@ function openSuppliers(){
 function openBrand(){
   window.open("../brand/brands.html", "_self");
 }
+
+function openMedicalConsumables(){
+  window.open("../medc/medical-consumables.html", "_self")
+}
+
+function openNonMedicalConsumables(){
+  window.open("../nonmedc/nonmedical-consumables.html", "_self")
+}
+
+function openDashboard(){
+  window.open("../dashboard/dashboard.html", "_self")
+}
+
+function openSearch(){
+  window.open("search-brand-manufacturer.html", "_self")
+}
+
+function openUserManagement(){
+  window.open("../user/user.html", "_self")
+}
