@@ -35,6 +35,7 @@ function renderMedSupplies() {
         <td>${m.batch_id}</td>
         <td>${m.medical_supplies_name}</td>
         <td>${m.quantity}</td>
+        <td>expiration date</td>
         <td><a href="#" onclick="openOut(${i})">OUT</a></td>
         <td><a href="medsupply-details.html?id=${m.batch_id}">DETAILS</a></td>
         <td><a href="#" onclick="deleteMedsupplies(${i})">DELETE</a></td>
@@ -105,11 +106,11 @@ function backToDetails() {
 }
 
 function openSuppliers() {
-  window.open("../supplier/suppliers.html", "_self");
+  window.open("../../supplier/suppliers.html", "_self");
 }
 
 function openBrand() {
-  window.open("../brand/brands.html", "_self");
+  window.open("../../brand/brands.html", "_self");
 }
 
 function openMedicalConsumables(){
@@ -159,4 +160,25 @@ function confirmOut(index) {
   medsupplies[index].quantity = String(available - used);
   closeOut();
   renderMedSupplies();
+}
+
+function openNonMedicalConsumables(){
+  window.open("../../nonmedc/nonmedical-consumables.html", "_self")
+}
+
+function openDashboard(){
+  window.open("../../dashboard/dashboard.html", "_self")
+}
+
+
+function openUserManagement(){
+  window.open("../../user/user.html", "_self")
+}
+
+function backToMedicine(){
+  window.open("medicalsupplies.html", "_self")
+}
+
+function openSearch(){
+  window.open("medicalsupplies-search.html", "_self")
 }
