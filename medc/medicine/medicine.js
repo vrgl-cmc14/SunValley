@@ -111,11 +111,11 @@ function backToDetails() {
 }
 
 function openSuppliers() {
-  window.open("../supplier/suppliers.html", "_self");
+  window.open("../../supplier/suppliers.html", "_self");
 }
 
 function openBrand() {
-  window.open("../brand/brands.html", "_self");
+  window.open("../../brand/brands.html", "_self");
 }
 
 function openMedicalConsumables(){
@@ -165,4 +165,25 @@ function confirmOut(index) {
   medicine[index].quantity = String(available - used);
   closeOut();
   renderMedicine();
+}
+
+function openNonMedicalConsumables(){
+  window.open("../../nonmedc/nonmedical-consumables.html", "_self")
+}
+
+function openDashboard(){
+  window.open("../../dashboard/dashboard.html", "_self")
+}
+
+
+function openUserManagement(){
+  window.open("../../user/user.html", "_self")
+}
+
+function backToMedicine(){
+  window.open("medicine.html", "_self")
+}
+
+function openSearch(){
+  window.open("medicine-search.html", "_self")
 }
