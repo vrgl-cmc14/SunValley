@@ -121,3 +121,28 @@ function openSuppliers(){
 function openBrand(){
   window.open("../brand/brands.html", "_self");
 }
+
+function openNonMedicalConsumables(){
+  window.open("../nonmedc/nonmedical-consumables.html", "_self");
+}
+
+function openDashboard(){
+  window.open("../dashboard/dashboard.html", "_self")
+}
+
+
+function openUserManagement(){
+  window.open("../user/user.html", "_self")
+}
+
+function backToSuppliers(){
+  window.open("suppliers.html", "_self")
+}
+
+function openSearch(){
+  window.open("supplier-search.html", "_self")
+}
+
+function openMedicalConsumables(){
+  window.open("../medc/medical-consumables.html", "_self")
+}
